@@ -1,10 +1,7 @@
 <p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
 
 <a href="https://soniditos.com/desktop">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/hero-oscuro.webp">
-    <img src="docs/hero-claro.webp" width="100%" alt="Soniditos Desktop: la app de escritorio de open.soniditos.com con su barra de controles propia">
-  </picture>
+  <img src="docs/hero.webp" width="100%" alt="Soniditos Desktop: la app de escritorio de open.soniditos.com con su barra de controles propia">
 </a>
 
 <h1 align="center">Soniditos Desktop</h1>
@@ -94,4 +91,4 @@ soniditos-desktop/
 
 ---
 
-<p align="center">Hecho por <a href="https://github.com/virtuanista">Pepe Alvar</a></p>
+<p align="center">Hecho por <a href="https://github.com/virtuanista">Pepe Alvar</a> · <a href="https://virtuanista.github.io/">Portafolio</a> · <a href="https://virtuanista.github.io/p/sondesk/">Ficha del proyecto</a></p>
